@@ -2,7 +2,7 @@
 
 The instances of the paper that are certified feasible under the rules of the
 current code, ready to use, each with its certificate; only such instances are
-here (for LATO and 3_studies see below). Nothing here has to be generated. The
+here (for 3_studies see below). Nothing here has to be generated. The
 folder is written by `scripts/assemble_repository_instances.py` from the
 certificates of `scripts/certify_instance_feasibility.py`.
 
@@ -52,14 +52,7 @@ instance hash in a run record can be matched against this registry.
 
 ## LATO
 
-Not included yet: it has no feasibility certificate. On 08.10.2026 the
-certification MILP under the current rules (131 million rows) ran out of
-memory at the root relaxation, so neither a plan nor a proof of infeasibility
-exists. 99.8 % of those rows are the pairwise rows of PR5 (the break between
-online and in-person lessons), so LATO is run without PR5, as in the paper,
-and needs a certificate under a profile without PR5. The instance
-(`artifacts/Corrected_lato_3fix.yaml`, the 3-fix version with the two 250-seat
-auditoriums, de-identified) is added here once it is certified.
+LATO, the second real instance, enters only an appendix of the paper and is not shared publicly.
 
 ## 3_studies
 

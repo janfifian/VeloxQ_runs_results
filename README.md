@@ -47,10 +47,10 @@ bytes. The map is not published.
 
 ## What is not here
 
-The MILP-to-QUBO compiler and the instance generator are closed, and VeloxQ is a commercial
-product, so the runs cannot be repeated from this repository; the run records give every run's
-settings and software versions, and every VeloxQ call's job id. LATO, the second real instance,
-enters only an appendix of the paper and has no feasibility certificate; it is not here.
+The MILP-to-QUBO compiler and the instance generator are closed, and both solvers, Gurobi and
+VeloxQ, are commercial products, so the runs cannot be repeated from this repository; the run
+records give every run's settings and software versions, and every VeloxQ call's job id. LATO,
+the second real instance, enters only an appendix of the paper and is not shared publicly.
 
 ## Files
 
